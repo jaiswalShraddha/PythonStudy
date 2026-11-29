@@ -9,7 +9,6 @@
 # age = int(age_text)  # Convert the input string to an integer
 # print(f"Next year you will be {age + 1}")
 
-
 print(int("12")) 
 # converts whole-number text
 
@@ -25,6 +24,7 @@ total = price * quantity
 print(f"Total: {total}")
 
 
+# --------------------------------------------------------------------------------------------------------------
 # Exercise 1] : Convert Celsius to Fahrenheit
 
 # Convert a Single Value
@@ -43,6 +43,9 @@ def celsius_to_fehrenheit(celsius):
 # Example: Todays morning temperature
 print(celsius_to_fehrenheit(24))
 
+
+
+# --------------------------------------------------------------------------------------------
 # Exercise 2] : What happens if someone enters `hello` when `float` is expected? 
 
 celsius = float(input("Enter temperature in Celsius : "))
