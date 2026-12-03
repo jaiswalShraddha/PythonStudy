@@ -4,18 +4,18 @@
 # The colon and consistent indentation matter; four spaces is conventional.
 
 print("\n Checking grades: \n")
-# score = int(input("Enter Score 0-100 : "))
+score = int(input("Enter Score 0-100 : "))
 
-# if score >= 90:
-#     grade = "A"
-# elif score >= 80:
-#     grade = "B"
-# elif score >= 70:
-#     grade = "C"
-# else:
-#     grade = "Needs more study"
+if score >= 90:
+    grade = "A"
+elif score >= 80:
+    grade = "B"
+elif score >= 70:
+    grade = "C"
+else:
+    grade = "Needs more study"
     
-# print(grade)
+print(grade)
 
 # Combine conditions with `and`, `or`, and `not`. 
 # `and` requires both conditions; `or` requires at least one. 
