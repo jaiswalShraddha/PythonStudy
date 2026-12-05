@@ -51,6 +51,42 @@ print("-".join(["2026", "09", "25"]))
 # \\	one backslash
 # \"	a double quote, inside a string between double quotes
 
+print("Line one\nLine two")
+print("Item:\tSamosa")
+print("C:\new\tests")
+print(r"C:\new\tests")
+
+# strings.py: text, its characters, and its methods
+first_name = "Meera"
+greeting = "Hello, " + first_name + "!"
+print(greeting)
+print("-" * 20)
+print(len(greeting))
+
+item = "masala chai"
+print(item[0])
+print(item[-1])
+print(item[0:6])
+print(item[7:])
+
+typed = "  Masala Chai  "
+print(f"[{typed.strip()}]")
+print(typed.strip().lower())
+print(typed.strip().upper())
+print(typed.strip().replace("Chai", "Coffee"))
+print(f"[{typed}]")
+
+test_id = "TC-101: Login with a valid password"
+print(test_id.startswith("TC-"))
+print(test_id.endswith("password"))
+print("Login" in test_id)
+print("login" in test_id)
+print(test_id.find(":"))
+
+name = "Samosa"
+price_text = "25"
+print(f"{'Item':<12}{'Price':>6}")
+print(f"{name:<12}{price_text:>6}")
 
 # _________________________________________________________________________________________________________________
 # Exercise - 1: 
